@@ -7,6 +7,6 @@ To add a row describing your transform to the spreadsheet transform-register.xls
 - Contact email: person who is prepared to discuss experience with interested people
 - Status: suggested values are planned, developing, testing, live
 - Test cases: optional link to folder containing test cases - pairs of source example and target required from tranform
-- Transform source: optional link to folder containing source code of transform. Define soure languages available, eg C#, XSLT
+- Transform source: optional link to folder containing source code of transform. Define source languages available, eg C#, XSLT
 - Description: any other information of interest, e.g where deployed.
 
